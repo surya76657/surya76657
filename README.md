@@ -16,9 +16,14 @@ I lead UI initiatives for Search & Recommendations at Roku. I’ve led frontend 
 
 ## Engineering contributions
 
-- **Accessible video analysis workflows** — Made running and failed jobs distinguishable from items that had never been processed. Aligned status indicators across views and made status labels available to assistive technology.
 - **Shared UI for partner tools** — Reused filtering components and request handling across content workflows. Resolved a data-provider integration issue between a partner portal and its shared component library.
 - **Design systems at Zeta** — Led frontend architecture for the Galaxy Design System, giving teams reusable components and consistent UI standards.
+
+### DVU case study
+
+- **Before** — In the title-indexing panel, a running or failed video analysis job looked the same as a title that had never been processed.
+- **After** — I switched the panel to shared, theme-aware status indicators and made the status labels available to screen readers.
+- **Outcome** — Operators can distinguish unprocessed, running, completed, and failed jobs directly in the title list in both light and dark mode. The related Jest tests passed.
 
 ## Tech stack
 
