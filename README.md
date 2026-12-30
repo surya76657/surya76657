@@ -1,4 +1,4 @@
-# Hi, I’m Surya Prakash 👋
+![Surya Prakash](./profile-banner.jpg)
 
 **Senior Software Engineer at Roku · Bengaluru, India**
 
@@ -6,7 +6,7 @@ I lead UI initiatives for Roku’s Search & Recommendations platform. I build to
 
 At Zeta, I led frontend architecture for the Galaxy Design System. I enjoy building reusable UI foundations, working on frontend performance, and sharing what I learn about UI engineering and system design.
 
-[Explore projects](#side-projects) · [See my toolkit](#what-i-work-with) · [Connect](#find-me-online)
+[Explore projects](#side-projects) · [GitHub stats](#github-stats) · [See my toolkit](#what-i-work-with) · [Connect](#find-me-online)
 
 ## Side projects
 
@@ -49,6 +49,13 @@ A browser-based video player built with Angular.
 </details>
 
 [Browse all repositories](https://github.com/surya76657?tab=repositories)
+
+## GitHub stats
+
+<p align="center">
+  <a href="https://github.com/surya76657#js-contribution-activity-description"><img width="250" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=surya76657&amp;theme=dracula&amp;hide_logo=true" alt="GitHub activity summary for Surya Prakash" /></a>
+  <a href="https://github.com/surya76657?tab=repositories"><img width="340" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=surya76657&amp;theme=dracula&amp;hide_logo=true" alt="Top languages by GitHub repository for Surya Prakash" /></a>
+</p>
 
 ## What I work with
 
