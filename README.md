@@ -6,16 +6,47 @@ I lead UI initiatives for Roku’s Search & Recommendations platform. I build to
 
 At Zeta, I led frontend architecture for the Galaxy Design System. I enjoy building reusable UI foundations, working on frontend performance, and sharing what I learn about UI engineering and system design.
 
+[Explore projects](#side-projects) · [See my toolkit](#what-i-work-with) · [Connect](#find-me-online)
+
 ## Side projects
 
-I code for fun, too. Here are a few things I’ve built.
+Expand a project to see what it does and explore the code.
 
-| Project | What it does |
-| --- | --- |
-| [Chat App](https://github.com/surya76657/chat-app) | Real-time chat with broadcast and direct messages, built with Node.js, Express, and WebSockets. |
-| [Event Management](https://github.com/surya76657/event-management) | A React prototype for displaying event details. |
-| [Photo Gallery](https://github.com/surya76657/photo-gallery) | A photo gallery built with React and TypeScript. |
-| [Video Player](https://github.com/surya76657/video-player) | A browser-based video player built with Angular and TypeScript. |
+<details open>
+<summary><strong>Chat App</strong> · Node.js, Express, WebSockets</summary>
+
+Real-time chat with broadcast messages and one-to-one conversations.
+
+[Repository](https://github.com/surya76657/chat-app) · [Messaging server](https://github.com/surya76657/chat-app/blob/main/server.js) · [Client code](https://github.com/surya76657/chat-app/tree/main/client)
+
+</details>
+
+<details>
+<summary><strong>Event Management</strong> · React</summary>
+
+A prototype for displaying event details, with the pages and UI components organized separately.
+
+[Repository](https://github.com/surya76657/event-management) · [Event pages](https://github.com/surya76657/event-management/tree/main/src/pages) · [Components](https://github.com/surya76657/event-management/tree/main/src/components)
+
+</details>
+
+<details>
+<summary><strong>Photo Gallery</strong> · React, TypeScript</summary>
+
+A photo-browsing app with a TypeScript UI and a separate store for gallery state.
+
+[Repository](https://github.com/surya76657/photo-gallery) · [Gallery components](https://github.com/surya76657/photo-gallery/tree/master/src/components) · [State store](https://github.com/surya76657/photo-gallery/blob/master/src/store.ts)
+
+</details>
+
+<details>
+<summary><strong>Video Player</strong> · Angular, TypeScript</summary>
+
+A browser-based video player built with Angular.
+
+[Repository](https://github.com/surya76657/video-player) · [Player source](https://github.com/surya76657/video-player/tree/master/src) · [Local setup](https://github.com/surya76657/video-player#development-server)
+
+</details>
 
 [Browse all repositories](https://github.com/surya76657?tab=repositories)
 
