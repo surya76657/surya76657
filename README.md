@@ -2,11 +2,17 @@
 
 **Senior Software Engineer at Roku · Bengaluru, India**
 
-I lead UI initiatives for Roku’s Search & Recommendations platform. I build tools that help teams review video analysis, check content quality, and identify duplicate titles in machine learning workflows.
+I lead frontend work for Roku’s Search & Recommendations platform, building tools for content operations and machine learning workflows.
 
 At Zeta, I led frontend architecture for the Galaxy Design System. I enjoy building reusable UI foundations, working on frontend performance, and sharing what I learn about UI engineering and system design.
 
-[Explore projects](#side-projects) · [GitHub stats](#github-stats) · [See my toolkit](#what-i-work-with) · [Connect](#find-me-online)
+[AI initiatives](#ai-initiatives) · [Explore projects](#side-projects) · [GitHub stats](#github-stats) · [See my toolkit](#what-i-work-with) · [Connect](#find-me-online)
+
+## AI initiatives
+
+- **Deep Video Understanding at Roku** — Led UI development for scene analysis and for reviewing actor and object detections. Integrated actor data into the video analysis workflow.
+- **AI-powered content quality at Roku** — Built interfaces for automated quality checks and title deduplication on the Search & Recommendations platform.
+- **AI-assisted CI/CD at Zeta** — Introduced AI automation into developer pipelines to help optimize builds, anticipate failures, and streamline deployments.
 
 ## Side projects
 
@@ -56,6 +62,13 @@ A browser-based video player built with Angular.
   <a href="https://github.com/surya76657#js-contribution-activity-description"><img width="250" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=surya76657&amp;theme=dracula&amp;hide_logo=true" alt="GitHub activity summary for Surya Prakash" /></a>
   <a href="https://github.com/surya76657?tab=repositories"><img width="340" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=surya76657&amp;theme=dracula&amp;hide_logo=true" alt="Top languages by GitHub repository for Surya Prakash" /></a>
 </p>
+
+### Contribution snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/surya76657/surya76657/snake-output/contribution-snake-dark.svg" />
+  <img alt="Animated purple snake tracing Surya Prakash’s GitHub contribution calendar" src="https://raw.githubusercontent.com/surya76657/surya76657/snake-output/contribution-snake.svg" />
+</picture>
 
 ## What I work with
 
