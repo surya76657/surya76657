@@ -1,18 +1,60 @@
 ![Surya Prakash](./profile-banner.jpg)
 
-**Senior Software Engineer at Roku · Bengaluru, India**
+**Staff-level frontend engineering · AI/ML tooling · Technical leadership**
 
-I lead frontend work for Roku’s Search & Recommendations platform, building tools for content operations and machine learning workflows.
+Senior Software Engineer at Roku · Bengaluru, India
 
-At Zeta, I led frontend architecture for the Galaxy Design System. I enjoy building reusable UI foundations, working on frontend performance, and sharing what I learn about UI engineering and system design.
+I lead UI initiatives for Search & Recommendations at Roku. I’ve led frontend architecture for content management tools supporting more than 25 million items, and I build interfaces that help teams make decisions from AI and operational data.
 
-[AI initiatives](#ai-initiatives) · [Explore projects](#side-projects) · [GitHub stats](#github-stats) · [See my toolkit](#what-i-work-with) · [Connect](#find-me-online)
+[AI initiatives](#ai-initiatives) · [Engineering contributions](#engineering-contributions) · [Tech stack](#tech-stack) · [Projects](#side-projects) · [GitHub stats](#github-stats) · [Connect](#find-me-online)
 
 ## AI initiatives
 
 - **Deep Video Understanding at Roku** — Led UI development for scene analysis and for reviewing actor and object detections. Integrated actor data into the video analysis workflow.
 - **AI-powered content quality at Roku** — Built interfaces for automated quality checks and title deduplication on the Search & Recommendations platform.
 - **AI-assisted CI/CD at Zeta** — Introduced AI automation into developer pipelines to help optimize builds, anticipate failures, and streamline deployments.
+
+## Engineering contributions
+
+- **Accessible video analysis workflows** — Made running and failed jobs distinguishable from items that had never been processed. Aligned status indicators across views and made status labels available to assistive technology.
+- **Shared UI for partner tools** — Reused filtering components and request handling across content workflows. Resolved a data-provider integration issue between a partner portal and its shared component library.
+- **Design systems at Zeta** — Led frontend architecture for the Galaxy Design System, giving teams reusable components and consistent UI standards.
+
+## Tech stack
+
+**Frontend**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-50347F?style=flat&logo=typescript&logoColor=E9D7FF)
+![JavaScript](https://img.shields.io/badge/JavaScript-50347F?style=flat&logo=javascript&logoColor=E9D7FF)
+![React](https://img.shields.io/badge/React-50347F?style=flat&logo=react&logoColor=E9D7FF)
+![Vue.js](https://img.shields.io/badge/Vue.js-50347F?style=flat&logo=vuedotjs&logoColor=E9D7FF)
+![Preact](https://img.shields.io/badge/Preact-50347F?style=flat&logo=preact&logoColor=E9D7FF)
+![Redux](https://img.shields.io/badge/Redux-50347F?style=flat&logo=redux&logoColor=E9D7FF)
+![RxJS](https://img.shields.io/badge/RxJS-50347F?style=flat&logo=reactivex&logoColor=E9D7FF)
+![HTML](https://img.shields.io/badge/HTML-50347F?style=flat&logo=html5&logoColor=E9D7FF)
+![CSS](https://img.shields.io/badge/CSS-50347F?style=flat&logo=css&logoColor=E9D7FF)
+
+**Architecture and testing**
+
+![Design systems](https://img.shields.io/badge/Design%20systems-50347F?style=flat)
+![Micro-frontends](https://img.shields.io/badge/Micro--frontends-50347F?style=flat)
+![Jest](https://img.shields.io/badge/Jest-50347F?style=flat&logo=jest&logoColor=E9D7FF)
+![Cypress](https://img.shields.io/badge/Cypress-50347F?style=flat&logo=cypress&logoColor=E9D7FF)
+
+**Backend and data**
+
+![Node.js](https://img.shields.io/badge/Node.js-50347F?style=flat&logo=nodedotjs&logoColor=E9D7FF)
+![REST APIs](https://img.shields.io/badge/REST%20APIs-50347F?style=flat)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-50347F?style=flat&logo=postgresql&logoColor=E9D7FF)
+![MySQL](https://img.shields.io/badge/MySQL-50347F?style=flat&logo=mysql&logoColor=E9D7FF)
+![Firebase](https://img.shields.io/badge/Firebase-50347F?style=flat&logo=firebase&logoColor=E9D7FF)
+
+**Languages and tooling**
+
+![Python](https://img.shields.io/badge/Python-50347F?style=flat&logo=python&logoColor=E9D7FF)
+![C](https://img.shields.io/badge/C-50347F?style=flat&logo=c&logoColor=E9D7FF)
+![C++](https://img.shields.io/badge/C%2B%2B-50347F?style=flat&logo=cplusplus&logoColor=E9D7FF)
+![Git](https://img.shields.io/badge/Git-50347F?style=flat&logo=git&logoColor=E9D7FF)
 
 ## Side projects
 
@@ -69,13 +111,6 @@ A browser-based video player built with Angular.
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/surya76657/surya76657/snake-output/contribution-snake-dark.svg" />
   <img alt="Animated purple snake tracing Surya Prakash’s GitHub contribution calendar" src="https://raw.githubusercontent.com/surya76657/surya76657/snake-output/contribution-snake.svg" />
 </picture>
-
-## What I work with
-
-- **Frontend** — TypeScript, JavaScript, React, Vue.js, Preact, Redux, RxJS, HTML, and CSS
-- **Architecture and testing** — Design systems, micro-frontends, Jest, and Cypress
-- **Backend and data** — Node.js, REST APIs, PostgreSQL, MySQL, and Firebase
-- **Other languages and tools** — Python, C/C++, and Git
 
 ## Find me online
 
