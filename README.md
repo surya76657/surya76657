@@ -10,7 +10,7 @@ I lead UI initiatives for Search & Recommendations at Roku. I’ve led frontend 
 
 ## AI initiatives
 
-- **Deep Video Understanding at Roku** — Led UI development for scene analysis and for reviewing actor and object detections. Integrated actor data into the video analysis workflow.
+- **Deep Video Understanding at Roku** — Led frontend design and development for interfaces that let teams review scene analysis and actor and object detections. [DVU case study](#dvu-case-study)
 - **AI-powered content quality at Roku** — Built interfaces for automated quality checks and title deduplication on the Search & Recommendations platform.
 - **AI-assisted CI/CD at Zeta** — Introduced AI automation into developer pipelines to help optimize builds, anticipate failures, and streamline deployments.
 
@@ -21,8 +21,10 @@ I lead UI initiatives for Search & Recommendations at Roku. I’ve led frontend 
 
 ### DVU case study
 
+I designed and built Roku’s Deep Video Understanding (DVU) frontend from scratch. I owned the interaction design, visual design, and frontend architecture, shaping how operators review scene findings, detections, and related actor data.
+
 - **Before** — In the title-indexing panel, a running or failed video analysis job looked the same as a title that had never been processed.
-- **After** — I switched the panel to shared, theme-aware status indicators and made the status labels available to screen readers.
+- **After** — I aligned the panel and confirmation dialog with DVU’s purple design tokens, reused shared status indicators for light and dark mode, and made status labels available to screen readers.
 - **Outcome** — Operators can distinguish unprocessed, running, completed, and failed jobs directly in the title list in both light and dark mode. The related Jest tests passed.
 
 ## Tech stack
